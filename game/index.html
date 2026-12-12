@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidepool Labyrinth — chart the reef, light the beacon</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #06283f; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  #game { width: min(100vw, calc(100vh * 1.6)); aspect-ratio: 1280 / 800; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+<canvas id="game" aria-label="Tidepool Labyrinth: swim a coral maze as a sea turtle, find three pearls to light the exit beacon before the tide turns, while your reef chart fills in as you explore"></canvas>
+</div>
+<p id="status" role="status" aria-live="polite">Tidepool Labyrinth. Press Enter to dive in. Swim with WASD or arrow keys, or click a cell to pathfind.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
